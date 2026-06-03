@@ -5,12 +5,10 @@ import "./App.css";
 function App() {
   const [display, setDisplay] = useState("");
 
-  // Add number or operator to display
   const handleClick = (value) => {
     setDisplay(display + value);
   };
   
-  // Calculate result
   const handleEqual = () => {
     try {
       setDisplay(eval(display).toString());
